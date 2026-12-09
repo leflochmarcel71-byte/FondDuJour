@@ -1,0 +1,5 @@
+# Adresse secrète de l'agenda : ne jamais la publier
+agenda-url.txt
+agenda-cache.ics
+*.tmp
+fond-du-jour.png
